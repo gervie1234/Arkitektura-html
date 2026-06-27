@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pamana Arkitektura is a modern Filipino architecture studio designing refined homes, hospitality spaces, and commercial environments across the Philippines."
+    />
+    <meta
+      name="keywords"
+      content="architecture studio, luxury architecture, interior architecture, urban design, modern architecture firm"
+    />
+    <meta name="author" content="Pamana Arkitektura" />
+    <meta property="og:title" content="Pamana Arkitektura | Modern Filipino Architecture Studio" />
+    <meta
+      property="og:description"
+      content="Premium tropical-modern architecture for Filipino residences, hospitality spaces, commercial interiors, and urban environments."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80" />
+    <title>Pamana Arkitektura | Modern Filipino Architecture Studio</title>
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var savedTheme = localStorage.getItem("pamana-theme");
+        var systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var requestedTheme = params.get("theme");
+        var theme = requestedTheme === "light" || requestedTheme === "dark" ? requestedTheme : savedTheme || (systemDark ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Pamana Arkitektura home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>Pamana Arkitektura</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="primary-menu">
+          <li><a href="#about">Studio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark theme" data-theme-toggle>
+              <span class="theme-toggle-icon" aria-hidden="true"></span>
+              <span class="visually-hidden" data-theme-label>Dark</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Filipino Architecture / Interiors / Tropical Modern Design</p>
+          <h1 id="hero-title">Modern Filipino spaces with lasting presence.</h1>
+          <p class="hero-copy">
+            We design refined homes, resorts, commercial interiors, and civic places for the Philippine climate,
+            balancing quiet luxury with light, airflow, craft, and a deeply Filipino sense of welcome.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Start a Brief</a>
+          </div>
+        </div>
+        <aside class="hero-panel glass reveal" aria-label="Studio highlights">
+          <div>
+            <span class="stat-number" data-count="18">0</span>
+            <span>Years shaping Philippine spaces</span>
+          </div>
+          <div>
+            <span class="stat-number" data-count="64">0</span>
+            <span>Projects across Luzon, Visayas, and Mindanao</span>
+          </div>
+          <div>
+            <span class="stat-number" data-count="27">0</span>
+            <span>Design awards and professional citations</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro" id="about">
+        <div class="section-kicker reveal">The Studio</div>
+        <div class="intro-grid">
+          <div class="intro-copy reveal">
+            <h2>Tropical-modern architecture rooted in Filipino living.</h2>
+            <p>
+              Pamana Arkitektura partners with Filipino families, developers, and local institutions to create buildings
+              that feel elegant, practical, and enduring. Our work balances sculptural clarity with climate intelligence,
+              from concept strategy to site delivery.
+            </p>
+          </div>
+          <div class="intro-card glass reveal">
+            <p>
+              Every project begins with context: araw, hangin, ulan, proportion, craft, and the daily rituals of the
+              people who will inhabit the place. The result is architecture that feels calm, considered, and proudly local.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Services</span>
+          <h2>Design intelligence across every scale.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span>01</span>
+            <h3>Residential Architecture</h3>
+            <p>Private homes, rest houses, townhouses, and family compounds with refined Filipino spatial storytelling.</p>
+          </article>
+          <article class="service-card reveal">
+            <span>02</span>
+            <h3>Hospitality & Retail</h3>
+            <p>Resorts, cafes, restaurants, boutique hotels, and branded spaces built for warm guest journeys.</p>
+          </article>
+          <article class="service-card reveal">
+            <span>03</span>
+            <h3>Interior Architecture</h3>
+            <p>Material palettes, custom fixtures, lighting concepts, and furniture direction for cohesive luxury.</p>
+          </article>
+          <article class="service-card reveal">
+            <span>04</span>
+            <h3>Urban & Cultural</h3>
+            <p>Public-facing places, galleries, workplace campuses, and mixed-use destinations with civic presence.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Featured Projects</span>
+          <h2>Selected work with a strong sense of place.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card large reveal">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1300&q=80" alt="Modern luxury house exterior with warm lighting" />
+            <div>
+              <span>Private Residence / Batangas</span>
+              <h3>Anilao Cliff House</h3>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80" alt="Elegant contemporary hotel lounge interior" />
+            <div>
+              <span>Hospitality / Siargao</span>
+              <h3>Harana Resort</h3>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80" alt="Geometric modern museum facade against the sky" />
+            <div>
+              <span>Cultural / Quezon City</span>
+              <h3>Silangan Gallery</h3>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Minimal premium office with glass walls and warm light" />
+            <div>
+              <span>Workplace / BGC Taguig</span>
+              <h3>Arc Forum Manila</h3>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Luxury bedroom interior with neutral materials" />
+            <div>
+              <span>Interior / Makati</span>
+              <h3>Salcedo Loft</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline" id="timeline">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Project Timeline</span>
+          <h2>A clear path from first conversation to final handover.</h2>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item reveal">
+            <span>01</span>
+            <h3>Discovery</h3>
+            <p>Client conversations, site research, barangay and city context, budget alignment, and feasibility review.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>02</span>
+            <h3>Concept</h3>
+            <p>Spatial narratives, tropical massing, material direction, mood studies, and early cost intelligence.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>03</span>
+            <h3>Development</h3>
+            <p>Detailed drawings, consultant coordination, procurement support, and local approvals documentation.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <span>04</span>
+            <h3>Delivery</h3>
+            <p>Site observation, quality review, styling oversight, and a polished final handover experience.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team" id="team">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Meet the Team</span>
+          <h2>Led by designers who understand both vision and execution.</h2>
+        </div>
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Portrait of Isabel Reyes, founding partner" />
+            <h3>Isabel Reyes</h3>
+            <p>Founding Partner</p>
+          </article>
+          <article class="team-card reveal">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Portrait of Miguel Santos, design director" />
+            <h3>Miguel Santos</h3>
+            <p>Design Director</p>
+          </article>
+          <article class="team-card reveal">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="Portrait of Ana Dizon, interiors lead" />
+            <h3>Ana Dizon</h3>
+            <p>Interiors Lead</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Client Testimonials</span>
+          <h2>Trusted by ambitious clients and discerning institutions.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="glass reveal">
+            <p>"Pamana turned our Batangas site into a home that feels both world-class and unmistakably Filipino. Every decision was elegant, calm, and beautifully managed."</p>
+            <cite>Patricia Lim, Private Client</cite>
+          </blockquote>
+          <blockquote class="glass reveal">
+            <p>"Their team understood our guests, our climate, and our brand. The finished resort feels premium without losing the warmth people love about the Philippines."</p>
+            <cite>Rafael Cruz, Isla Verde Hospitality</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section awards">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Awards & Certifications</span>
+          <h2>Recognized for craft, innovation, and responsible design.</h2>
+        </div>
+        <div class="award-strip reveal" aria-label="Awards and certifications list">
+          <span>Philippine Green Building Council</span>
+          <span>LEED AP Certified</span>
+          <span>World Architecture Festival</span>
+          <span>Asia Pacific Property Awards</span>
+          <span>Interior Design Excellence Citation</span>
+        </div>
+      </section>
+
+      <section class="section faq">
+        <div class="section-heading reveal">
+          <span class="section-kicker">FAQ</span>
+          <h2>Answers before the first site walk.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>Do you work internationally?</summary>
+            <p>Yes. Our core work is in the Philippines, and we collaborate with local architects, consultants, and contractors for projects across Luzon, Visayas, and Mindanao.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can you manage interiors and architecture together?</summary>
+            <p>Absolutely. Integrated architecture and interior direction is one of our core strengths, especially for Filipino homes, resorts, restaurants, and premium commercial spaces.</p>
+          </details>
+          <details class="reveal">
+            <summary>How early should we involve the studio?</summary>
+            <p>The earlier the better. We can evaluate sites, shape the brief, test budgets, and identify opportunities before major commitments are made.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you help with permits and local approvals?</summary>
+            <p>Yes. We prepare the required architectural documentation and coordinate with the right consultants so the permitting process is organized from the beginning.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can you work with our preferred contractor?</summary>
+            <p>Yes. We can collaborate with your contractor, review shop drawings, answer site questions, and help protect the design intent during construction.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you design for the Philippine climate?</summary>
+            <p>Yes. We consider sun path, cross ventilation, rain protection, material durability, and indoor-outdoor transitions suited to tropical living.</p>
+          </details>
+          <details class="reveal">
+            <summary>What project budget do you usually work with?</summary>
+            <p>Budgets vary by site, scope, finishes, and construction method. During discovery, we help align the design ambition with a realistic cost direction.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <span class="section-kicker">Contact</span>
+            <h2>Bring us a site, a brief, or an ambition.</h2>
+            <p>Tell us where you are in the process. Our studio will respond within two business days to arrange a private consultation.</p>
+            <div class="contact-details">
+              <a href="mailto:hello@pamanaarkitektura.ph">hello@pamanaarkitektura.ph</a>
+              <a href="tel:+63288450198">+63 2 8845 0198</a>
+              <span>Unit 1205, One Corporate Plaza, Ayala Avenue, Makati City, Metro Manila</span>
+            </div>
+          </div>
+          <form class="contact-form glass reveal" aria-label="Contact form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span>Project Type</span>
+              <select name="project-type" required>
+                <option value="">Select one</option>
+                <option>Private Residence</option>
+                <option>Hospitality</option>
+                <option>Interior Architecture</option>
+                <option>Urban / Cultural</option>
+              </select>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          </form>
+        </div>
+        <div class="map-placeholder reveal" role="img" aria-label="Google Maps location placeholder">
+          <span>Google Maps Placeholder</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>Pamana Arkitektura</span>
+        </a>
+        <p>Modern Filipino architectural design for clients who value restraint, craft, climate, and atmosphere.</p>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="#about">Studio</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="copyright">© 2026 Pamana Arkitektura. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
